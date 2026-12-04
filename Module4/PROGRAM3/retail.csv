@@ -1,0 +1,8 @@
+transaction_id,region,product_category,revenue
+T101,South,Electronics,110000
+T102,North,Clothing,4000
+T103,West,Electronics,60000
+T104,East,Grocery,600
+T105,South,Clothing,3000
+T106,North,Electronics,25000
+T107,West,Grocery,720
