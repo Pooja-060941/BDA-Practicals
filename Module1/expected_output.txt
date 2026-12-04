@@ -1,3 +1,0 @@
-MySQL and MongoDB should each contain 5 student records.
-CSE query: Ravi (101), Kiran (103).
-Total_Students / countDocuments: 5.
